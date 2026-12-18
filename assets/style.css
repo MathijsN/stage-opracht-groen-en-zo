@@ -76,14 +76,14 @@ section {
         position: absolute;
         inset: 0;
         z-index: -1;
-        background-image: url(./assets/images/hero-img.avif);
+        background-image: url(../assets/images/hero-img.avif);
         background-position: bottom;
         background-size: cover;
         filter: blur(5px);
         scale: 1.5;
 
         @media (width > 700px) {
-            background-image: url(./assets/images/hero-img-2x.avif);
+            background-image: url(../assets/images/hero-img-2x.avif);
             scale: 1.2;
         }
 
@@ -136,7 +136,7 @@ section {
                 padding-inline: 1.75rem;
 
                 &::after {
-                    content: url(./assets/icons/arrow-icon.svg);
+                    content: url(../assets/icons/arrow-icon.svg);
                 }
             }
         }
